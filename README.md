@@ -2,6 +2,8 @@
 
 In diesem Projekt spielt ein Mensch auf einem physischen 7×6-„Vier gewinnt“-Spielfeld gegen einen Roboter. Nach dem Zug des Spielers wird das Spielfeld per Bildverarbeitung erfasst, an einen Spielalgorithmus mit konfigurierbarer Suchtiefe übergeben und der berechnete Gegenzug über die Hardwaresteuerung ausgeführt, koordiniert über REST-Schnittstellen in Docker-Containern.
 
+*Dieses Projekt wurde im Rahmen der Module **Realisierung intelligenter Systeme** (Wintersemester 2026) an der **Fachhochschule Erfurt** entwickelt und implementiert.*
+
 ## Projektstruktur
 In jedem Repo liegt eine 'requirements.txt' mit einer Liste der notwendigen Python Bibliotheken. Diese werden im Docker Image automatisch installiert.
 Zudem ist der Eintrittspunkt jeweils ./src/main.py
